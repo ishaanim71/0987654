@@ -1,0 +1,64 @@
+<html>
+
+<head>
+    <title>DOM</title>
+    <style>
+        .background {
+            background-color: rgb(70, 65, 112);
+            padding: 10px;
+            border-radius: 5px;
+            font-style: italic;
+            color: white;
+        }
+        #body{
+            background-color: rgb(30, 38, 78);
+        }
+        
+        header {
+                    grid-area:header;
+                     background-color: rgb(30, 38, 78);
+                 
+                 }
+                 #Intro {
+                    grid-area:intro;
+                 }
+                 #main-section {
+                    grid-area:main-section;
+                 }
+    </style>
+</head>
+
+<body>
+    <!--Heading-->
+    <h1 id="heading"> 
+        <h1>Welcome to the solar system</h1>
+   
+    <script>
+        let div = document.createElement('div');
+        div.id = "paragraphs";
+        div.className = "background";
+        div.innerHTML = "<p>There are 8 planets in the solar system</p>";
+        document.body.append(div);
+
+        let heading = document.getElementById('heading');
+        heading.innerHTML = "";
+    </script>
+    <p>click on the links to see planets</p>
+    <a href="https://science.nasa.gov/learn/heat/resource/sun-3d-model/">Sun</a>
+    <a href="https://artsandculture.google.com/asset/mercury/wgHJcpiv71wTPw?hl=en">Mercury</a>
+    <a href="https://artsandculture.google.com/asset/venus-surface/xAHHmNkh0n8ZAw?hl=en">Venus</a>
+    <a href="https://solarsystem.nasa.gov/gltf_embed/2393/">Earth</a>
+    <a href="https://science.nasa.gov/resource/planet-mars-3d-model/">Mars</a>
+    <a href="https://solarsystem.nasa.gov/gltf_embed/2375/">Jupiter</a>
+    <a href="https://sketchfab.com/3d-models/saturn-c09a1970148c43ad99db134a9d6d00b5">Saturn</a>
+    <a href="https://solarsystem.nasa.gov/gltf_embed/2344/">Uranus</a>
+    <a href="https://solarsystem.nasa.gov/gltf_embed/2364/">Neptune</a>
+    <a href="https://sketchfab.com/3d-models/pluto-a30ff3a5f4f3477d87fc534e0d1df7e2">Pluto</a>
+    <img src="https://cdn.hswstatic.com/gif/planet-order.jpg" alt="Solar System" width="500" height="300">
+  
+</style>
+
+
+</body>
+
+</html>
